@@ -18,55 +18,57 @@ a {
 
 header {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    padding: 1.5rem 1rem;
+    justify-content: space-between;
+    padding: 1rem 0.5rem;
     background: #f0f2f5;
     border-bottom: 2px solid #888;
-    gap: 1.5rem;
+    gap: 0.5rem;
+    flex-wrap: nowrap;
 }
 
 nav .nav-links {
     display: flex;
     list-style: none;
-    gap: 4rem;
-    flex-wrap: wrap;
+    gap: 0.5rem;
+    flex-wrap: nowrap;
     justify-content: center;
     font-weight: bold;
-    font-size: 1.1rem;
+    font-size: 0.7rem;
 }
 
 .search-bar {
     width: 100%;
-    max-width: 600px;
     position: relative;
-    left: -65px;
+    flex: 1;
 }
 
 .search-bar i {
     position: absolute;
-    left: 15px;
+    left: 8px;
     top: 50%;
     transform: translateY(-50%);
     color: #555;
-    font-size: 1.1rem;
+    font-size: 0.8rem;
 }
 
 .search-bar input {
     width: 100%;
-    padding: 0.8rem 1.5rem 0.8rem 2.5rem;
+    padding: 0.4rem 0.5rem 0.4rem 1.8rem;
     border: 1px solid #888;
     border-radius: 25px;
     background: #fff;
-    font-size: 1rem;
+    font-size: 0.7rem;
 }
 
 .user-actions {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
+    gap: 0.5rem;
     font-weight: bold;
-    font-size: 1.1rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
 }
 
 .main-banner {
@@ -178,16 +180,36 @@ footer {
     }
 
     header {
-        flex-direction: row;
-        justify-content: space-between;
         padding: 1.5rem 2.5rem;
+        gap: 1.5rem;
         flex-wrap: wrap;
+    }
+
+    nav .nav-links {
+        font-size: 1.1rem;
+        gap: 2rem;
     }
 
     .search-bar {
         order: 3;
         flex: 1 1 100%;
         margin-top: 1rem;
+        max-width: 100%;
+    }
+
+    .search-bar input {
+        padding: 0.8rem 1.5rem 0.8rem 2.5rem;
+        font-size: 1rem;
+    }
+
+    .search-bar i {
+        left: 15px;
+        font-size: 1.1rem;
+    }
+
+    .user-actions {
+        font-size: 1.1rem;
+        gap: 1.5rem;
     }
 
     .main-banner {
@@ -216,6 +238,7 @@ footer {
         flex: 1;
         margin-top: 0;
         margin: 0 3rem;
+        max-width: 600px;
     }
 
     .main-banner {
